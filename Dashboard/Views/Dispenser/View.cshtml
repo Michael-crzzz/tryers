@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "View Dispenser - Under Maintenance";
+}
+
+<div class="container mt-5 text-center">
+    <div class="card shadow-lg border-0">
+        <div class="card-body py-5">
+            <i class="fas fa-exclamation-triangle fa-4x text-danger mb-3"></i>
+            <h3 class="fw-bold text-secondary">View Details Page Under Maintenance</h3>
+            <p class="text-muted mb-4">
+                This page is temporarily unavailable as we’re making some updates.<br />
+                Thank you for your patience!
+            </p>
+            <a asp-controller="Dashboard" asp-action="Index" class="btn btn-primary">
+                <i class="fas fa-arrow-left me-2"></i> Return to Dashboard
+            </a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+}
